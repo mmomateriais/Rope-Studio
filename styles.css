@@ -691,3 +691,7 @@ html:not(.motion) .how__rope { display: none; }
   .foot__about p { font-size: 17px; }
 }
 @media (max-width: 900px) { .art__blob-top { display: none; } }
+
+/* Títulos grandes com quebra equilibrada */
+.display { text-wrap: balance; }
+@media (max-width: 720px) { .how__panel > div p, .how__panel--intro p { max-width: 26ch; margin-left: auto; margin-right: auto; text-wrap: balance; } }
