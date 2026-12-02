@@ -695,3 +695,7 @@ html:not(.motion) .how__rope { display: none; }
 /* Títulos grandes com quebra equilibrada */
 .display { text-wrap: balance; }
 @media (max-width: 720px) { .how__panel > div p, .how__panel--intro p { max-width: 26ch; margin-left: auto; margin-right: auto; text-wrap: balance; } }
+.art__blob-bot-m { display: none; }
+@media (max-width: 900px) { .art__blob-bot-m { display: inline; } .art__blob-bot-d { display: none; } }
+@media (max-width: 720px) { .cta__scene { margin-top: 84px; } }
+@media (min-width: 721px) { .cta__scene { margin-top: clamp(24px, 5vh, 56px); } }
