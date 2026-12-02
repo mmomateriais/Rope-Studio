@@ -1,0 +1,7 @@
+# versões antigas guardadas só no computador
+_v1/
+_backup-hero-circulo/
+# arquivos de trabalho de ferramentas
+.taste-skill/
+.DS_Store
+Thumbs.db
